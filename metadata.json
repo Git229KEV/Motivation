@@ -1,0 +1,6 @@
+{
+  "name": "Always in Your Corner",
+  "description": "A personal support dashboard and heartfelt letter celebrating every small milestone and quiet season of growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
